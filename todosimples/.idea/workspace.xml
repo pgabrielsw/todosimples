@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a9395c9c-a787-43c2-bd2e-4438d998522d" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="package-info" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/todosimples-api" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/todosimples/src/main/java/br/com/pgabriel/todosimples/TodosimplesApplication.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0000000000763107" />
+      <entry key="M5" value="1.0006561959717113" />
+      <entry key="M10" value="1.150663620568598" />
+      <entry key="M15" value="1.9442060730200343" />
+      <entry key="M30" value="7.010604592356043" />
+      <entry key="H1" value="16.270267752985937" />
+      <entry key="H2" value="25.38679333776253" />
+      <entry key="H4" value="31.834186669988156" />
+      <entry key="D1" value="38.50147698858998" />
+      <entry key="W1" value="39.78228983538141" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="2.6857750467150626E-279" />
+      <entry key="S10" value="5.182446378608331E-140" />
+      <entry key="S30" value="3.728306480506766E-47" />
+      <entry key="S60" value="6.105985981401172E-24" />
+      <entry key="M2" value="2.4710293364104705E-12" />
+      <entry key="M5" value="2.275889439207934E-5" />
+      <entry key="M10" value="0.0047706283016054965" />
+      <entry key="M15" value="0.028338947731481722" />
+      <entry key="M30" value="0.16834175872754123" />
+      <entry key="H1" value="0.410294721788547" />
+      <entry key="H2" value="0.6405425214523601" />
+      <entry key="H4" value="0.8003390040803711" />
+      <entry key="D1" value="0.9635605194630549" />
+      <entry key="W1" value="0.9947111808845902" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.013230395505664488" />
+      <entry key="MS500" value="0.421031476804208" />
+      <entry key="S2" value="0.8055242910487502" />
+      <entry key="S5" value="0.9171311757700474" />
+      <entry key="S10" value="0.9576696590004549" />
+      <entry key="S30" value="0.9856859725588518" />
+      <entry key="S60" value="0.9928171898989521" />
+      <entry key="M2" value="0.9964021226671647" />
+      <entry key="M5" value="0.9992376333362836" />
+      <entry key="M10" value="1.154643653096484" />
+      <entry key="M15" value="1.9717757595185428" />
+      <entry key="M30" value="7.177804352244738" />
+      <entry key="H1" value="16.679311252493076" />
+      <entry key="H2" value="26.026379059071196" />
+      <entry key="H4" value="32.63393088907747" />
+      <entry key="D1" value="39.46491840063639" />
+      <entry key="W1" value="40.776983453900044" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Mxq7yiSepnbS7Sx6fNrY1833or" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.TodosimplesApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MTUIDSLShowcaseConfigurable&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a9395c9c-a787-43c2-bd2e-4438d998522d" name="Changes" comment="" />
+      <created>1796302403367</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796302403367</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
