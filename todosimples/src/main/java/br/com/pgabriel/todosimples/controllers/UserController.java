@@ -33,8 +33,14 @@ public class UserController {
     public ResponseEntity<Void> create(@Valid @RequestBody User obj){
         this.userService.create(obj);
         URI uri = ServletUriComponentsBuilder.fromCurrentRequest()
-                .path("/id").buildAndExpand(obj.getId()).toUri();
+                .path("/{id}").buildAndExpand(obj.getId()).toUri();
         return ResponseEntity.created(uri).build();
+    }
+
+    @PostMapping("/login")
+    public ResponseEntity<User> login(@RequestBody User obj){
+        User user = this.userService.login(obj.getUsername(), obj.getPassword());
+        return ResponseEntity.ok(user);
     }
 
     @PutMapping("{id}")

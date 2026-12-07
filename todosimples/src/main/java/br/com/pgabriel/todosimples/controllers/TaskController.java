@@ -2,6 +2,7 @@ package br.com.pgabriel.todosimples.controllers;
 
 import br.com.pgabriel.todosimples.models.Task;
 import br.com.pgabriel.todosimples.services.TaskService;
+import br.com.pgabriel.todosimples.services.UserService;
 import jakarta.validation.Valid;
 import org.apache.catalina.connector.Response;
 import org.springframework.http.ResponseEntity;
@@ -19,8 +20,11 @@ public class TaskController {
 
     private TaskService taskService;
 
-    public TaskController(TaskService taskService) {
+    private UserService userService;
+
+    public TaskController(TaskService taskService, UserService userService ) {
         this.taskService = taskService;
+        this.userService = userService;
     }
 
     @GetMapping("{id}")
@@ -31,6 +35,7 @@ public class TaskController {
 
     @GetMapping("/user/{userId}")
     public ResponseEntity<List<Task>> findAllByUserId(@PathVariable Long userId){
+        userService.findById(userId);
         List<Task> objs = this.taskService.findAllByUserId(userId);
         return ResponseEntity.ok().body(objs);
     }
@@ -40,7 +45,7 @@ public class TaskController {
     public ResponseEntity<Void> create(@Valid @RequestBody Task obj){
         this.taskService.create(obj);
         URI uri = ServletUriComponentsBuilder.fromCurrentRequest()
-                .path("/id").buildAndExpand(obj.getId()).toUri();
+                .path("/{id}").buildAndExpand(obj.getId()).toUri();
         return ResponseEntity.created(uri).build();
     }
 

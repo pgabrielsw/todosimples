@@ -4,7 +4,9 @@ import br.com.pgabriel.todosimples.models.Task;
 import br.com.pgabriel.todosimples.models.User;
 import br.com.pgabriel.todosimples.repositories.TaskRepository;
 import jakarta.transaction.Transactional;
+import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
+import org.springframework.web.server.ResponseStatusException;
 
 import java.util.List;
 import java.util.Optional;
@@ -23,7 +25,8 @@ public class TaskService {
 
     public Task findById(Long id){
         Optional<Task> task = this.taskRepository.findById(id);
-        return task.orElseThrow(()-> new RuntimeException("Tarefa não encontrada! Id: " + id + ", Tipo: " + Task.class.getName()));
+        return task.orElseThrow(() -> new ResponseStatusException(
+                HttpStatus.NOT_FOUND, "Tarefa não encontrada. Id: " + id));
     }
 
     @Transactional
@@ -48,7 +51,7 @@ public class TaskService {
             this.taskRepository.deleteById(id);
 
         } catch (Exception e){
-            throw new RuntimeException("Não é possivel exxcluir pois há entidades relacionadas!");
+            throw new RuntimeException("Não é possivel excluir pois há entidades relacionadas!");
         }
     }
 

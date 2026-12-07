@@ -30,7 +30,7 @@ public class User {
     private String username;
 
 
-    @JsonProperty(access = JsonProperty.Access.READ_WRITE) //Quando retornar o json, não mostrar a senha no front
+    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY) //A senha é aceita no JSON de entrada, mas nunca retornada
     @Column(name = "password", length = 60, nullable = false)
     @NotNull(groups = {CreateUser.class, UpdateUser.class})
     @NotEmpty(groups = {CreateUser.class, UpdateUser.class})
