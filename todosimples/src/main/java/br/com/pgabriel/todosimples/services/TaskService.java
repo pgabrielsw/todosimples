@@ -1,0 +1,53 @@
+package br.com.pgabriel.todosimples.services;
+
+import br.com.pgabriel.todosimples.models.Task;
+import br.com.pgabriel.todosimples.models.User;
+import br.com.pgabriel.todosimples.repositories.TaskRepository;
+import jakarta.transaction.Transactional;
+import org.springframework.stereotype.Service;
+
+import java.util.Optional;
+
+@Service
+public class TaskService {
+
+    private TaskRepository taskRepository;
+
+    private UserService userService;
+
+    public TaskService(TaskRepository taskRepository, UserService userService) {
+        this.taskRepository = taskRepository;
+        this.userService = userService;
+    }
+
+    public Task findById(Long id){
+        Optional<Task> task = this.taskRepository.findById(id);
+        return task.orElseThrow(()-> new RuntimeException("Tarefa não encontrada! Id: " + id + ", Tipo: " + Task.class.getName()));
+    }
+
+    @Transactional
+    public Task create (Task obj){
+        User user = this.userService.findById(obj.getUser().getId());
+        obj.setId(null);
+        obj.setUser(user);
+        obj = this.taskRepository.save(obj);
+        return obj;
+    }
+
+    @Transactional
+    public Task update (Task obj){
+        Task newObj = findById(obj.getId());
+        newObj.setDescription(obj.getDescription());
+        return this.taskRepository.save(newObj);
+    }
+
+    public void delete (Long id){
+        findById(id);
+        try {
+            this.taskRepository.deleteById(id);
+
+        } catch (Exception e){
+            throw new RuntimeException("Não é possivel exxcluir pois há entidades relacionadas!");
+        }
+    }
+}
