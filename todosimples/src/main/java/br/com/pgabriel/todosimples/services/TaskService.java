@@ -6,6 +6,7 @@ import br.com.pgabriel.todosimples.repositories.TaskRepository;
 import jakarta.transaction.Transactional;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
 import java.util.Optional;
 
 @Service
@@ -49,5 +50,10 @@ public class TaskService {
         } catch (Exception e){
             throw new RuntimeException("Não é possivel exxcluir pois há entidades relacionadas!");
         }
+    }
+
+    public List<Task> findAllByUserId(Long userId){
+        List<Task> tasks = this.taskRepository.findByUser_Id(userId);
+        return tasks;
     }
 }
